@@ -241,4 +241,4 @@ tr.appendChild(td5)
 tableHead();
 tableValue();
 
-localStorage.removeItem("financialData")
+//localStorage.removeItem("financialData")
