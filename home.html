@@ -203,13 +203,13 @@
   <h5>
    Fill the form correctly and click save.
   </h5>
-<form>
-  <input type="text"  class="form-control mt-3" placeholder="Enter Description">
+<form id="form">
+  <input type="text"  class="form-control mt-3" placeholder="Enter Description" id="recordDescription">
  
-  <input type="number" class="form-control mt-3 w-80" placeholder="Enter Amount">
+  <input type="number" class="form-control mt-3 w-80" placeholder="Enter Amount" id="recordAmount">
 
  <!-- selecting data type -->
- <select class="w-100 h-30 mt-4">
+ <select class="w-100 h-30 mt-4" id="selectRecordType">
    <option selected disabled>Select data type</option>
   
    <option value="income">Income</option>
@@ -218,7 +218,7 @@
   
  </select>
  
- <button class="btn btn-success form-control mt-3">Save Data</button>
+ <button class="btn btn-success form-control mt-3" id="save">Save Data</button>
 </form>
 </div>
 
@@ -248,7 +248,7 @@
 
 
  <!-- start of code for history -->
- <section class="m-3 bg-success-subtle text-success">
+ <section class="m-3 p-2 bg-success-subtle text-success" id="history">
     <h2 class="text-success text-center">History</h2>
 
   <p>
@@ -256,6 +256,17 @@
   </p>
 
 
+<div id="table-container">
+  <table id="table" border="1">
+   
+  </table>
+
+
+ 
+</div>
+
+
+  
   
  </section> 
  
